@@ -309,7 +309,6 @@
         if (playingNow) {
           btn.textContent = "\u23F8\uFE0E";
           btn.setAttribute("aria-label", "Pause " + title);
-          btn.setAttribute("title", "Pause");
         } else {
           btn.textContent = "\u25B6";
           var canResume =
@@ -318,7 +317,6 @@
             "aria-label",
             (canResume ? "Resume " : "Play ") + title
           );
-          btn.setAttribute("title", canResume ? "Resume" : "Play");
         }
       });
     }
@@ -335,10 +333,8 @@
       signalBtn.disabled = false;
       if (isVideoPowerOff) {
         signalBtn.setAttribute("aria-label", "Turn video on");
-        signalBtn.setAttribute("title", "Turn video on");
       } else {
         signalBtn.setAttribute("aria-label", "Turn video off");
-        signalBtn.setAttribute("title", "Turn video off");
       }
     }
 
@@ -738,7 +734,6 @@
       var toggleBtn = card.querySelector(".rec-card__toggle");
       var playBtn = card.querySelector(".rec-card__play");
       playBtn.setAttribute("aria-label", "Play " + String(item.title || "case"));
-      playBtn.setAttribute("title", "Play");
 
       function setCollapsed(collapsed) {
         card.setAttribute("data-collapsed", collapsed ? "true" : "false");
