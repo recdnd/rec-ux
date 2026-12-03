@@ -1,80 +1,80 @@
 [
  {
-  "id": "web",
-  "name": "Web サイト",
-  "kind": "PDF p.3",
-  "url": "https://rec.ooo/",
-  "live": "https://rec.ooo/"
- },
- {
-  "id": "logo",
-  "name": "ロゴ / ブランド",
-  "kind": "PDF p.4"
- },
- {
-  "id": "jacket",
-  "name": "ジャケット",
-  "kind": "PDF p.5",
-  "url": "https://rec.ooo/band/"
- },
- {
   "id": "spiral",
   "name": "Spiral",
-  "kind": "PDF p.6",
+  "kind": "PDF p.3",
   "url": "https://spiral.ooo/",
   "live": "https://spiral.ooo/"
  },
  {
   "id": "spiral-parts",
   "name": "Spiral の部品",
-  "kind": "PDF p.7, 8",
+  "kind": "PDF p.4, 5",
+  "url": "https://spiral.ooo/"
+ },
+ {
+  "id": "spiral-m",
+  "name": "Spiral のスマホ",
+  "kind": "PDF p.6",
   "url": "https://spiral.ooo/"
  },
  {
   "id": "cloutric",
   "name": "Cloutric",
-  "kind": "PDF p.9",
+  "kind": "PDF p.7",
   "url": "https://cloutric.com/"
  },
  {
-  "id": "spiral-m",
-  "name": "Spiral のスマホ",
-  "kind": "PDF p.10",
-  "url": "https://spiral.ooo/"
+  "id": "dungeons",
+  "name": "sus dungeons",
+  "kind": "PDF p.8",
+  "url": "https://rec.ooo/dungeons/"
  },
  {
   "id": "bag",
   "name": "持ち物欄 / NPC 表",
-  "kind": "PDF p.11",
+  "kind": "PDF p.9",
   "url": "https://rec.ooo/dungeons/"
  },
  {
   "id": "chara",
   "name": "キャラクターとアイコン",
-  "kind": "PDF p.12",
+  "kind": "PDF p.10",
   "url": "https://rec.ooo/dungeons/"
  },
  {
   "id": "braintank",
   "name": "BraintankAI",
-  "kind": "PDF p.13, 14",
+  "kind": "PDF p.11, 12",
   "url": "https://braintank.ai/",
   "live": "https://braintank.ai/"
  },
  {
   "id": "nav",
   "name": "スマホの下の帯",
-  "kind": "PDF p.15"
+  "kind": "PDF p.13"
+ },
+ {
+  "id": "web",
+  "name": "Web サイト",
+  "kind": "PDF p.14",
+  "url": "https://rec.ooo/",
+  "live": "https://rec.ooo/"
+ },
+ {
+  "id": "jacket",
+  "name": "ジャケット",
+  "kind": "PDF p.15",
+  "url": "https://rec.ooo/band/"
+ },
+ {
+  "id": "logo",
+  "name": "ロゴ / ブランド",
+  "kind": "PDF p.16"
  },
  {
   "id": "spec",
   "name": "Design spec",
-  "kind": "PDF p.16"
- },
- {
-  "id": "dungeons",
-  "name": "sus dungeons",
-  "kind": "PDF p.17",
-  "url": "https://rec.ooo/dungeons/"
+  "kind": "PDF p.17"
  }
 ]
