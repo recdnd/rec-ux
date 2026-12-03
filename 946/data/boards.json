@@ -21,60 +21,60 @@
  {
   "id": "cloutric",
   "name": "Cloutric",
-  "kind": "PDF p.7",
+  "kind": "PDF p.7, 8",
   "url": "https://cloutric.com/"
  },
  {
   "id": "dungeons",
   "name": "sus dungeons",
-  "kind": "PDF p.8",
+  "kind": "PDF p.9",
   "url": "https://rec.ooo/dungeons/"
  },
  {
   "id": "bag",
   "name": "持ち物欄 / NPC 表",
-  "kind": "PDF p.9",
+  "kind": "PDF p.10",
   "url": "https://rec.ooo/dungeons/"
  },
  {
   "id": "chara",
   "name": "キャラクターとアイコン",
-  "kind": "PDF p.10",
+  "kind": "PDF p.11",
   "url": "https://rec.ooo/dungeons/"
  },
  {
   "id": "braintank",
   "name": "BraintankAI",
-  "kind": "PDF p.11, 12",
+  "kind": "PDF p.12, 13",
   "url": "https://braintank.ai/",
   "live": "https://braintank.ai/"
  },
  {
   "id": "nav",
   "name": "スマホの下の帯",
-  "kind": "PDF p.13"
+  "kind": "PDF p.14"
  },
  {
   "id": "web",
   "name": "Web サイト",
-  "kind": "PDF p.14",
+  "kind": "PDF p.15",
   "url": "https://rec.ooo/",
   "live": "https://rec.ooo/"
  },
  {
   "id": "jacket",
   "name": "ジャケット",
-  "kind": "PDF p.15",
+  "kind": "PDF p.16",
   "url": "https://rec.ooo/band/"
  },
  {
   "id": "logo",
   "name": "ロゴ / ブランド",
-  "kind": "PDF p.16"
+  "kind": "PDF p.17"
  },
  {
   "id": "spec",
   "name": "Design spec",
-  "kind": "PDF p.17"
+  "kind": "PDF p.18"
  }
 ]
