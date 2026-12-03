@@ -9,72 +9,72 @@
  {
   "id": "spiral-parts",
   "name": "Spiral の部品",
-  "kind": "PDF p.4, 5",
+  "kind": "PDF p.4, 5, 6, 7",
   "url": "https://spiral.ooo/"
  },
  {
   "id": "spiral-m",
   "name": "Spiral のスマホ",
-  "kind": "PDF p.6",
+  "kind": "PDF p.8",
   "url": "https://spiral.ooo/"
  },
  {
   "id": "cloutric",
   "name": "Cloutric",
-  "kind": "PDF p.7, 8",
+  "kind": "PDF p.9, 10, 11",
   "url": "https://cloutric.com/"
  },
  {
   "id": "dungeons",
   "name": "sus dungeons",
-  "kind": "PDF p.9",
+  "kind": "PDF p.12",
   "url": "https://rec.ooo/dungeons/"
  },
  {
   "id": "bag",
-  "name": "持ち物欄 / NPC 表",
-  "kind": "PDF p.10",
+  "name": "持ち物欄 / NPC 表 / 品物管理",
+  "kind": "PDF p.13, 14, 15",
   "url": "https://rec.ooo/dungeons/"
  },
  {
   "id": "chara",
   "name": "キャラクターとアイコン",
-  "kind": "PDF p.11",
+  "kind": "PDF p.16",
   "url": "https://rec.ooo/dungeons/"
  },
  {
   "id": "braintank",
   "name": "BraintankAI",
-  "kind": "PDF p.12, 13",
+  "kind": "PDF p.17, 18, 19, 20",
   "url": "https://braintank.ai/",
   "live": "https://braintank.ai/"
  },
  {
   "id": "nav",
   "name": "スマホの下の帯",
-  "kind": "PDF p.14"
+  "kind": "PDF p.21"
  },
  {
   "id": "web",
   "name": "Web サイト",
-  "kind": "PDF p.15",
+  "kind": "PDF p.22",
   "url": "https://rec.ooo/",
   "live": "https://rec.ooo/"
  },
  {
   "id": "jacket",
   "name": "ジャケット",
-  "kind": "PDF p.16",
+  "kind": "PDF p.23",
   "url": "https://rec.ooo/band/"
  },
  {
   "id": "logo",
   "name": "ロゴ / ブランド",
-  "kind": "PDF p.17"
+  "kind": "PDF p.24"
  },
  {
   "id": "spec",
   "name": "Design spec",
-  "kind": "PDF p.18"
+  "kind": "PDF p.25"
  }
 ]
