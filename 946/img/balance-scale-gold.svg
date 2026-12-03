@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4096" height="2784" viewBox="0 0 1024 696" role="img" aria-label="Gold balance scale vector">
+  <title>Gold Balance Scale</title>
+  <desc>Editable five-part vector recreation for game animation. Palette: 金 (gold). Classes: .lite / .dark / .rope.</desc>
+  <defs>
+    <style>
+      .lite { fill:#F0D07A; }
+      .dark { fill:#C9962A; }
+      .rope { fill:none; stroke:#E0B84E; stroke-width:6; stroke-linecap:butt; stroke-linejoin:round; }
+    </style>
+  </defs>
+
+  <!-- Layer 1: base -->
+  <g id="layer-1-base" data-layer="base">
+    <path class="dark" d="M428 555H596V586H688V616H336V586H428Z"/>
+  </g>
+
+  <!-- Layer 2: rods -->
+  <g id="layer-2-rods" data-layer="rods">
+    <path id="top-rod" class="lite" d="M505 102H519L520 143H504Z"/>
+    <path id="beam" class="lite" d="M275 157L512 150L752 157L752 171L512 181L275 171Z"/>
+    <path id="center-pole" class="lite" d="M501 188H523L535 555H489Z"/>
+  </g>
+
+  <!-- Layer 3: four circular discs -->
+  <g id="layer-3-circles" data-layer="circles">
+    <circle id="circle-top" class="dark" cx="512" cy="86" r="20"/>
+    <circle id="circle-center" class="dark" cx="512" cy="166" r="29"/>
+    <circle id="circle-left" class="dark" cx="275" cy="164" r="12"/>
+    <circle id="circle-right" class="dark" cx="752" cy="164" r="12"/>
+  </g>
+
+  <!-- Layer 4: left and right pans only (no hanging ropes) -->
+  <g id="layer-4-pans" data-layer="pans">
+    <g id="left-pan">
+      <path class="lite" d="M153 394H397C389 405 379 414 367 421C351 430 333 433 313 433H237C217 433 199 430 183 421C171 414 161 405 153 394Z"/>
+      <rect class="dark" x="145" y="380" width="259" height="14"/>
+    </g>
+    <g id="right-pan">
+      <path class="lite" d="M631 394H875C867 405 857 414 845 421C829 430 811 433 791 433H715C695 433 677 430 661 421C649 414 639 405 631 394Z"/>
+      <rect class="dark" x="623" y="380" width="259" height="14"/>
+    </g>
+  </g>
+
+  <!-- Layer 5: hanging ropes only -->
+  <g id="layer-5-ropes" data-layer="ropes">
+    <path id="rope-left-outer" class="rope" d="M270 174L161 379"/>
+    <path id="rope-left-inner" class="rope" d="M280 174L389 379"/>
+    <path id="rope-right-inner" class="rope" d="M747 174L640 379"/>
+    <path id="rope-right-outer" class="rope" d="M757 174L865 379"/>
+  </g>
+</svg>
