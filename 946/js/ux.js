@@ -84,6 +84,7 @@
     // 列はスクロールするので, 説明は最長の事例の高さを取る(右欄の 6 割まで)
     detail.style.minHeight = Math.min(h, side.clientHeight * 0.6) + "px";
     fill(items[cur]);
+    items[cur].el.scrollIntoView({ block: "nearest" });   // 説明の高さが決まって列が縮んだあとに, 選んだ行を見える所へ
   };
 
   const stageVideo = (c) => {
