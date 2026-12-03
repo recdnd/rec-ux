@@ -229,16 +229,16 @@ header .tag { color: var(--acc); background: var(--accbg); padding: .4mm 2.2mm; 
 .scd { flex: 1; display: flex; align-items: center; justify-content: center; gap: 3.4mm; background: #fff; margin: 2.4mm 0; padding: 3mm 2mm; flex-wrap: wrap; }
 .scm { margin: 2mm 0 0; display: flex; align-items: center; gap: 1.2mm; flex-wrap: wrap; } .scm i { width: 2.4mm; height: 2.4mm; border-radius: 50%; display: inline-block; } .scm code { font: 6.4pt ui-monospace, Menlo, monospace; color: var(--mute); margin-right: 1.4mm; } .scm code.v { margin-left: auto; color: var(--ink); background: rgba(0,0,0,.05); padding: .2mm 1mm; margin-right: 0; }
 .bl { display: flex; flex-direction: column; align-items: center; gap: 1.2mm; } .scd { gap: 2.4mm; } .bl small { font-size: 6.2pt; color: var(--mute); white-space: nowrap; }
-.bb { font: 12px/1 "Courier New", monospace; padding: 3px 5px 0; border: 1.5px solid #0000ff; color: #0000ff; border-radius: 9px; background: transparent; }
+.bb { font: 12px/1 "Courier New", monospace; padding: 2px 5px 1px; border: 1.5px solid #0000ff; color: #0000ff; border-radius: 9px; background: transparent; }
 .bb.on { border-color: #ff0000; color: #ff0000; } .bb.fill { background: #000; color: #fff; } .bb.au { border-color: #00ffea; color: #00ffea; text-shadow: 0 0 6px rgba(0,255,234,.6); background: #000; }
 .ul { color: #B700FF; font-size: 8pt; padding: 0 1mm; }
 .pk { position: relative; display: block; width: 11mm; height: 11mm; } .pk img { width: 100%; height: 100%; object-fit: cover; display: block; } .pk em { position: absolute; right: .6mm; bottom: .4mm; font-style: normal; font-size: 9pt; }
 .nv { display: flex; gap: 3mm; background: url(img/cv-Komorebi.jpg) center / cover; padding: 3mm 4mm; } .nv span { width: 8.5mm; height: 8.5mm; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 11pt; background: rgba(255,51,0,.10); backdrop-filter: blur(4px); }
 .nv span.cur { background: rgba(255,51,0,.32); } .nvk { display: flex; flex-direction: column; gap: .8mm; } .nvk small { font-size: 6.2pt; color: var(--mute); display: flex; align-items: center; gap: 1mm; } .nvk i { width: 3mm; height: 3mm; border-radius: 50%; display: inline-block; }
 /* 18 sus dungeons */
-.dg18 { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 96mm; gap: 4mm; }
+.dg18 { flex: 0 0 auto; display: grid; grid-template-columns: 1fr 96mm; gap: 4mm; }  /* 12-03 写真を元の比に戻したら下が空いたので, 箱を中身の高さに */
 .d18s, .d18t { display: flex; flex-direction: column; min-height: 0; }
-.d18r { display: flex; gap: 4mm; align-items: flex-start; } .d18r figure { margin: 0; } .d18r img { height: 98mm; width: auto; display: block; }
+.d18r { display: flex; gap: 4mm; align-items: flex-start; } .d18r figure { margin: 0; min-width: 0; } .d18r img { width: 100%; height: auto; display: block; }
 .d18m { margin-top: 3mm; } .d18m img { width: 100%; height: auto; display: block; }
 .d18t img.scale { width: 100%; height: auto; display: block; margin: 1mm 0 4mm; }
 .dl3 { display: flex; align-items: flex-start; justify-content: space-between; } .dl3 figure { width: 27mm; text-align: center; margin: 0; } .dl3 img { width: 22mm; height: 22mm; margin: 0 auto; display: block; }
@@ -257,8 +257,8 @@ body { display: flex; align-items: center; justify-content: center; }
 .wlogo { display: flex; align-items: center; } .wlogo .vdrip { width: auto; } .wlogo.sq .vdrip { height: 34mm; width: 34mm; } .wlogo.wd .vdrip { height: 14mm; width: 49.6mm; }
 </style></head><body><section class="pg dense">
 
-<div class="dg18"><div class="cbox d18s"><p class="cbt">画面</p><div class="d18r"><figure><img src="img/sec-game.png"><figcaption>地下二十四階。左 = 階と持ち物、右 = 地図</figcaption></figure>
-<figure><img src="img/dungeons-map-screen.png"><figcaption>地図の一つ</figcaption></figure></div>
+<div class="dg18"><div class="cbox d18s"><p class="cbt">画面</p><div class="d18r"><figure style="flex:1.3913 1 0"><img src="img/sec-game.png"><figcaption>地下二十四階。左 = 階と持ち物、右 = 地図</figcaption></figure>
+<figure style="flex:0.9080 1 0"><img src="img/dungeons-map-screen.png"><figcaption>地図の一つ</figcaption></figure></div>
 <figure class="d18m"><img src="img/sec-maps.png"><figcaption>地図の一覧(全 105 枚のうち 6 枚)</figcaption></figure></div>
 <div class="cbox d18t"><p class="cbt">店の天秤<small>品物とコインを皿に載せ、傾きで払いが足りるかを見せる</small></p><img class="scale" src="img/balance-scale-gold.svg">
 <p class="cbt">握手の 3 状態<small>天秤の真ん中の握手が、取引のボタン</small></p><div class="dl3"><figure><img src="img/deal-open.png" style="filter:brightness(0.75)"><figcaption><b>払いが足りない</b>手は離れて、少し暗い</figcaption></figure><span class="dar">→</span><figure><img src="img/deal-shut.png" style="filter:brightness(1)"><figcaption><b>払いが足りた</b>握手に切り替わる。途中のコマはない</figcaption></figure><span class="dar">→</span><figure><img src="img/deal-shut.png" style="filter:brightness(1.22)"><figcaption><b>握手に乗せる</b>明るくなる。押すと取引が成立</figcaption></figure></div></div></div></section><script>function z(){document.documentElement.style.setProperty('--z',Math.min(innerWidth/1123,innerHeight/794));}z();addEventListener('resize',z);</script></body></html>

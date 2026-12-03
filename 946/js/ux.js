@@ -1,11 +1,11 @@
-// 946 = デザイン支援会社型 UI/UX 版(2026-12-03 主筆「作品集鏈結應該是那個網絡的那個有視頻的作品集，對應pdf內容，不是一個pdf網頁版，也要針對goodpatch建模的」).
+// 946 = デザイン支援会社型 UI/UX 版(2026-12-03). 動画のある事例サイトで, 中身は PDF 作品集と対応する.
 //   骨格は 7xw(左 = 舞台, 右 = 板塊と事例の列 + 説明)から. 違い:
-//   - 板塊 = PDF 作品集の目次の一行ずつ. 右の灰字 = PDF の頁(boards.json kind).
-//   - 事例は 2 種: 動画(c.video, 7xw と同じ録画)/ PDF のその頁の図(c.panel -> p/<頁>.html を舞台の iframe に収める, 頁の中で縮尺を合わせる).
+//   - 板塊 = PDF 作品集の目次の一行ずつ. 右の灰字 = PDF のページ(boards.json kind).
+//   - 事例は 2 種: 動画(c.video, 7xw と同じ録画)/ PDF のそのページの図(c.panel -> p/<ページ>.html を舞台の iframe に収め, ページの中で縮尺を合わせる).
 //   - 説明は c.rows([[札, 文], ...])をそのまま並べる. 動画 = 課題 / 設計 / 結果, 図 = 旧 / 判断 / 今 など PDF の字.
-//   - 日本語だけ(PDF と同じ). 燈泡なし.
-//   - 板塊名に live があれば 🕹️: 押すとその真頁面を舞台に.
-// データは PD+FC 側 Goodpatch 作品集 build.py が書く(data/cases.json, data/boards.json, p/, img/, movies/).
+//   - 日本語だけ(PDF と同じ). 言語の切り替えはない.
+//   - 板塊名に live があれば 🕹️: 押すと本物のページを舞台に出す.
+// データは PD+FC 側の Goodpatch 作品集 build.py が書く(data/cases.json, data/boards.json, p/, img/, movies/).
 (async () => {
   const [cases, boards] = await Promise.all(
     ["data/cases.json", "data/boards.json"].map((u) => fetch(u, { cache: "no-cache" }).then((r) => r.json())));
