@@ -8,6 +8,12 @@
     var E = 'https://rec.ooo/api/pay?op=go';
     var f = (location.pathname.split('/')[1] || 'top').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 12) || 'top';
     if (/\.html?$/.test(f)) f = 'top';
+    /* 12-04 主筆「給領英途徑的另一個密碼…能通過不同密碼track哪來的」: y2p は通った碼の来源タグ(p-rec.src, 例 li)を f に付ける(y2p-li).
+       鍵の前で止まっている間は y2p-gate で一度数え, 鍵が開いたら(prec:unlock)y2p / y2p-li で数える. 他の頁は今までどおり. */
+    var base = f;
+    var fsrc = function () { var s = ''; try { s = (localStorage.getItem('p-rec.src') || '').replace(/[^a-z0-9]/g, '').slice(0, 4); } catch (e) {} return s ? base + '-' + s : base; };
+    var gated = base === 'y2p' && document.documentElement.classList.contains('lk');
+    f = gated ? base + '-gate' : (base === 'y2p' ? fsrc() : base);
     var self = false;
     try { if (/[?&]self=1\b/.test(location.search)) localStorage.setItem('rec.self', '1'); self = localStorage.getItem('rec.self') === '1'; } catch (e) {}
     var send = function (o) {
@@ -18,6 +24,7 @@
     };
     var ref = ''; try { ref = document.referrer ? new URL(document.referrer).hostname : ''; } catch (e) {}
     send({ ev: 'pv', ref: ref });
+    if (gated) addEventListener('prec:unlock', function () { f = fsrc(); send({ ev: 'pv', ref: ref }); }, { once: true });
     document.addEventListener('click', function (ev) {
       var a = ev.target && ev.target.closest && ev.target.closest('a[href]'); if (!a) return;
       var u; try { u = new URL(a.href, location.href); } catch (e) { return; }
