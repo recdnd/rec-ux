@@ -5,7 +5,7 @@
 //   - 説明は c.rows([[札, 文], ...])をそのまま並べる. 動画 = 課題 / 設計 / 結果, 図 = 旧 / 判断 / 今 など PDF の字.
 //   - 日本語だけ(PDF と同じ). 言語の切り替えはない.
 //   - 板塊名に live があれば 🕹️: 押すと本物のページを舞台に出す.
-// データは PD+FC 側の Goodpatch 作品集 build.py が書く(data/cases.json, data/boards.json, p/, img/, movies/).
+// データは PD+FC 側の作品集 build.py が書く(data/cases.json, data/boards.json, p/, img/, movies/).
 (async () => {
   const [cases, boards] = await Promise.all(
     ["data/cases.json", "data/boards.json"].map((u) => fetch(u, { cache: "no-cache" }).then((r) => r.json())));
