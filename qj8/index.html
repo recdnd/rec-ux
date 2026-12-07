@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<!-- どのパスに置いても動くように: 末尾のスラッシュがない時は, 今の URL から <base> を補う(aeu と同じ). -->
+<script>(function(){var p=location.pathname;if(!/\/$/.test(p))p=/\.html?$/.test(p)?p.replace(/[^\/]*$/,""):p+"/";var b=document.createElement("base");b.href=p;document.head.appendChild(b);})();</script>
+<meta name="robots" content="noindex">
+<!-- コード名のサイト qj8(ブランドと UI の両方を見せる版, 2026-12-07). 骨格は 946 と同じ: 動画の事例サイト + PDF 作品集の頁ごとの図. 鎖なし, noindex.
+     data/ と p/ と img/ と movies/ は PD+FC 側の作品集 build.py が書く(手で直さない). index / js / css だけここで直す. -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
+<title>セツ シュントウ ポートフォリオ</title>
+<meta name="description" content="UI/UX の作品集。事例ごとに動画か、前の版と今の図。">
+<link rel="canonical" href="https://p.rec.ooo/qj8/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎞️</text></svg>">
+<link rel="stylesheet" href="css/ux.css?v=20261203b">
+</head>
+<body>
+<nav id="tools">
+  <a href="https://rec.ooo/" aria-label="rec.ooo">🏠</a>
+</nav>
+<main>
+  <section id="stage"><video id="vid" muted loop playsinline preload="metadata"></video><iframe id="live" hidden title="live page"></iframe></section>
+  <aside id="side">
+    <div id="list"></div>
+    <article id="detail">
+      <p id="t"></p>
+      <p id="line"></p>
+      <dl id="rows"></dl>
+      <p id="role"></p>
+    </article>
+  </aside>
+</main>
+<script src="js/ux.js?v=20261203d"></script>
+<script src="/track.js" defer></script>
+<script src="/rights.js" defer></script>
+</body>
+</html>

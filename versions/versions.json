@@ -1,6 +1,7 @@
 [
   {"path": "resume/", "name": "resume", "note": "通用. 英(x-default)/ 日は ja/, 日本語ブラウザは自動で ja. 根頁からここだけ連結. pf.rec.ooo は 301 でここへ"},
   {"path": "resume/ja/", "name": "resume 日本語", "note": "tools/resume/data.json から build.py で生成. 作品集は aeu/ へ"},
+  {"path": "qj8/", "name": "UI/UX・ブランド版", "note": "ブランドと UI の両方. 12-07: Rec Dungeons(ロゴ・ジャケット → 音楽サイト・1 クリック購入)を前に, Spiral / Cloutric / BraintankAI / Design spec / ロゴとイラスト, 小さな例は半頁. 日本語だけ. 鎖なし, noindex", "data": "ux"},
   {"path": "5g2/", "name": "UI/UX 版", "note": "機器・ツール寄り. 12-07: Ruvia / kiln / Design spec を前に, Web 以外の UI(sus / reclab / banana). 日本語だけ. 鎖なし, noindex", "data": "ux"},
   {"path": "946/", "name": "UI/UX 版", "note": "デザイン支援会社型. 12-03 動画の事例サイトに: 7xw の骨格 + PDF 作品集の頁ごとの図(板塊 = PDF 目次). 日本語だけ. 鎖なし, noindex", "data": "ux"},
   {"path": "7xw/", "name": "UI/UX 版", "note": "C2C マーケット型. y2p から複製: 英語が既定(燈泡で日本語), 買う / 払う / 持つ を先に, How I work. ux.rec.ooo の 301 先. 鎖なし, noindex", "data": "ux"},
