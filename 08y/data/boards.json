@@ -1,0 +1,40 @@
+[
+ {
+  "id": "cloutric",
+  "name": "Cloutric",
+  "kind": "PDF p.3, 4, 5",
+  "url": "https://cloutric.com/"
+ },
+ {
+  "id": "rd",
+  "name": "Rec Dungeons",
+  "kind": "PDF p.6",
+  "url": "https://rec.ooo/band/",
+  "live": "https://rec.ooo/band/"
+ },
+ {
+  "id": "spiral",
+  "name": "Spiral",
+  "kind": "PDF p.7, 8",
+  "url": "https://spiral.ooo/",
+  "live": "https://spiral.ooo/"
+ },
+ {
+  "id": "braintank",
+  "name": "BraintankAI",
+  "kind": "PDF p.9",
+  "url": "https://braintank.ai/",
+  "live": "https://braintank.ai/"
+ },
+ {
+  "id": "graphic",
+  "name": "グラフィック",
+  "kind": "PDF p.10"
+ },
+ {
+  "id": "dungeons",
+  "name": "sus dungeons",
+  "kind": "PDF p.11",
+  "url": "https://rec.ooo/dungeons/"
+ }
+]
