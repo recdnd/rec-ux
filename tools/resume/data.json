@@ -6,6 +6,15 @@
   "place": {"ja": "東京", "en": "Tokyo, Japan"},
   "email": "hi@rec.ooo",
   "site": "https://rec.ooo",
+  "open": {
+    "_": "2026-12-11 主筆「應該寫清楚在找工作, 並且下方做個什麼東西讓人能直接給我發郵件找我向我提供工作給雇用者」: 名字下一行 + 頁尾一塊(✉️ 開信, 主旨和欄位先填好; 📋 複製郵箱, 給沒設郵件 app 的人).",
+    "line":    {"ja": "就職先を探しています。", "en": "Open to work. Looking for a job."},
+    "head":    {"ja": "採用のご連絡", "en": "Hiring?"},
+    "ask":     {"ja": "お仕事のご連絡はメールでどうぞ。", "en": "Send me a job offer by email."},
+    "subject": {"ja": "お仕事のご相談(セツ シュントウ様)", "en": "Job opportunity for Xue Juntao"},
+    "body":    {"ja": "会社名:\n職種:\n勤務地:\n入社時期:\nご担当者名:\n", "en": "Company:\nRole:\nLocation / remote:\nStart date:\nYour name:\n"},
+    "copied":  {"ja": "コピーしました", "en": "copied"}
+  },
   "label": {
     "work":  {"ja": "作品", "en": "Work"},
     "role":  {"ja": "担当", "en": "Role"},

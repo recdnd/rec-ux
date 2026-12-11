@@ -11,13 +11,13 @@
   if(l.indexOf("ja")===0) location.replace("ja/"); }catch(e){} })();
 </script>
 <title>Xue Juntao - Independent Developer, Tokyo | Resume</title>
-<meta name="description" content="Resume of Xue Juntao, independent developer in Tokyo. Product design, front-end development, illustration. Chinese, English, Japanese. Work, role, education, languages.">
+<meta name="description" content="Resume of Xue Juntao, independent developer in Tokyo. Open to work. Product design, front-end development, illustration. Chinese, English, Japanese. Work, role, education, languages.">
 <link rel="canonical" href="https://p.rec.ooo/resume/">
 <link rel="alternate" hreflang="en" href="https://p.rec.ooo/resume/">
 <link rel="alternate" hreflang="ja" href="https://p.rec.ooo/resume/ja/">
 <link rel="alternate" hreflang="x-default" href="https://p.rec.ooo/resume/">
 <meta property="og:title" content="Xue Juntao - Independent Developer, Tokyo | Resume">
-<meta property="og:description" content="Resume of Xue Juntao, independent developer in Tokyo. Product design, front-end development, illustration. Chinese, English, Japanese. Work, role, education, languages.">
+<meta property="og:description" content="Resume of Xue Juntao, independent developer in Tokyo. Open to work. Product design, front-end development, illustration. Chinese, English, Japanese. Work, role, education, languages.">
 <meta property="og:url" content="https://p.rec.ooo/resume/">
 <meta property="og:type" content="profile">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📇</text></svg>">
@@ -44,6 +44,12 @@ a:active{ background:rgba(var(--float-k),.22); }
 .kind{ opacity:var(--dim); margin-left:8px; }
 .row{ display:grid; grid-template-columns:200px 1fr; gap:0 8px; }
 .when{ opacity:var(--dim); }
+.open{ margin-top:4px; }
+.hire p{ margin-bottom:4px; }
+.hire .acts{ display:flex; align-items:center; gap:3px; }
+.hire button{ font:inherit; padding:1px; cursor:pointer; background:none; opacity:.85; }
+.hire button:hover,.hire button:focus-visible{ opacity:1; outline:0; }
+.hire .ok{ opacity:var(--dim); }
 .hl{ position:fixed; top:2px; right:2px; }
 .dock{ position:fixed; right:2px; bottom:2px; display:flex; gap:4px; z-index:40; }
 .dock button{ font:inherit; font-size:11px; line-height:1.2; padding:3px 7px; cursor:pointer; user-select:none;
@@ -53,7 +59,7 @@ a:active{ background:rgba(var(--float-k),.22); }
 @media (max-width:560px){ main{ padding-top:20px; } .row{ grid-template-columns:1fr; margin-bottom:4px; } }
 @media print{
   @page{ size:A4; margin:16mm; }
-  .hl,.dock{ display:none; }
+  .hl,.dock,.hire button,.hire .ok{ display:none; }
   body{ padding:0; font-size:10.5px; }
   main{ max-width:none; padding:0; }
   a{ background:none; color:var(--ink); padding:0; }
@@ -66,6 +72,7 @@ a:active{ background:rgba(var(--float-k),.22); }
 <main>
   <header>
     <h1>Xue Juntao</h1>
+    <p class="open">Open to work. Looking for a job.</p>
     <p class="contact"><span>Tokyo, Japan</span><a href="mailto:hi@rec.ooo">hi@rec.ooo</a><a href="../y2p/" data-u="https://p.rec.ooo/y2p/">Portfolio</a></p>
   </header>
   <section class="work">
@@ -103,8 +110,17 @@ a:active{ background:rgba(var(--float-k),.22); }
     <li>Japanese (JLPT N1)</li>
     </ul>
   </section>
+  <section class="hire">
+    <h2>Hiring?</h2>
+    <p>Send me a job offer by email.</p>
+    <p class="acts"><a href="mailto:hi@rec.ooo?subject=Job%20opportunity%20for%20Xue%20Juntao&amp;body=Company%3A%0ARole%3A%0ALocation%20/%20remote%3A%0AStart%20date%3A%0AYour%20name%3A%0A">✉️ hi@rec.ooo</a><button type="button" id="cp" aria-label="copy email">📋</button><span class="ok" id="ok" hidden>copied</span></p>
+  </section>
 </main>
 <div class="dock"><button type="button" aria-label="print" onclick="print()">🖨️</button></div>
+<script>
+document.getElementById("cp").onclick=function(){ var ok=document.getElementById("ok");
+  navigator.clipboard.writeText("hi@rec.ooo").then(function(){ ok.hidden=false; setTimeout(function(){ ok.hidden=true; },1500); }); };
+</script>
 <script src="/track.js" defer></script>
 <script src="/rights.js" defer></script>
 </body>

@@ -36,6 +36,12 @@ a:active{ background:rgba(var(--float-k),.22); }
 .kind{ opacity:var(--dim); margin-left:8px; }
 .row{ display:grid; grid-template-columns:200px 1fr; gap:0 8px; }
 .when{ opacity:var(--dim); }
+.open{ margin-top:4px; }
+.hire p{ margin-bottom:4px; }
+.hire .acts{ display:flex; align-items:center; gap:3px; }
+.hire button{ font:inherit; padding:1px; cursor:pointer; background:none; opacity:.85; }
+.hire button:hover,.hire button:focus-visible{ opacity:1; outline:0; }
+.hire .ok{ opacity:var(--dim); }
 .hl{ position:fixed; top:2px; right:2px; }
 .dock{ position:fixed; right:2px; bottom:2px; display:flex; gap:4px; z-index:40; }
 .dock button{ font:inherit; font-size:11px; line-height:1.2; padding:3px 7px; cursor:pointer; user-select:none;
@@ -45,7 +51,7 @@ a:active{ background:rgba(var(--float-k),.22); }
 @media (max-width:560px){ main{ padding-top:20px; } .row{ grid-template-columns:1fr; margin-bottom:4px; } }
 @media print{
   @page{ size:A4; margin:16mm; }
-  .hl,.dock{ display:none; }
+  .hl,.dock,.hire button,.hire .ok{ display:none; }
   body{ padding:0; font-size:10.5px; }
   main{ max-width:none; padding:0; }
   a{ background:none; color:var(--ink); padding:0; }
@@ -64,8 +70,8 @@ def page(lang):
     title = ("セツ シュントウ(XUE JUNTAO) 個人開発者 東京 | レジュメ" if ja
              else "Xue Juntao - Independent Developer, Tokyo | Resume")
     desc = ("XUE JUNTAO(セツ シュントウ)のレジュメ。東京の個人開発者。"
-            "プロダクトデザイン、フロントエンド開発、イラスト。中国語、英語、日本語。作品、担当、学歴、語学。" if ja
-            else "Resume of Xue Juntao, independent developer in Tokyo. "
+            "就職先を探しています。プロダクトデザイン、フロントエンド開発、イラスト。中国語、英語、日本語。作品、担当、学歴、語学。" if ja
+            else "Resume of Xue Juntao, independent developer in Tokyo. Open to work. "
                  "Product design, front-end development, illustration. Chinese, English, Japanese. Work, role, education, languages.")
     other = ('<a class="hl" href="../?hl=en" hreflang="en" lang="en">EN</a>' if ja
              else '<a class="hl" href="ja/" hreflang="ja" lang="ja">日本語</a>')
@@ -96,6 +102,10 @@ def page(lang):
     lab = {k: E(L(v)) for k, v in D["label"].items()}
     pf = D["portfolio"][lang]
     pfu = "https://p.rec.ooo/" + pf.lstrip("./")
+    # 2026-12-11 主筆「應該寫清楚在找工作 ... 下方做個什麼東西讓人能直接給我發郵件」: 名字下一行寫在找工作; 頁尾 ✉️ = mailto(主旨 + 欄位先填), 📋 = 複製郵箱
+    O = D["open"]
+    from urllib.parse import quote
+    hire_href = "mailto:" + D["email"] + "?subject=" + quote(L(O["subject"])) + "&body=" + quote(L(O["body"]))
 
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
@@ -123,6 +133,7 @@ def page(lang):
 <main>
   <header>
     <h1>{E(L(D["name"]))}</h1>
+    <p class="open">{E(L(O["line"]))}</p>
     <p class="contact"><span>{E(L(D["place"]))}</span><a href="mailto:{E(D["email"])}">{E(D["email"])}</a><a href="{pf}" data-u="{pfu}">{lab["pf"]}</a></p>
   </header>
   <section class="work">
@@ -149,8 +160,17 @@ def page(lang):
 {lng}
     </ul>
   </section>
+  <section class="hire">
+    <h2>{E(L(O["head"]))}</h2>
+    <p>{E(L(O["ask"]))}</p>
+    <p class="acts"><a href="{E(hire_href)}">✉️ {E(D["email"])}</a><button type="button" id="cp" aria-label="copy email">📋</button><span class="ok" id="ok" hidden>{E(L(O["copied"]))}</span></p>
+  </section>
 </main>
 <div class="dock"><button type="button" aria-label="print" onclick="print()">🖨️</button></div>
+<script>
+document.getElementById("cp").onclick=function(){{ var ok=document.getElementById("ok");
+  navigator.clipboard.writeText({json.dumps(D["email"])}).then(function(){{ ok.hidden=false; setTimeout(function(){{ ok.hidden=true; }},1500); }}); }};
+</script>
 <script src="/track.js" defer></script>
 <script src="/rights.js" defer></script>
 </body>
